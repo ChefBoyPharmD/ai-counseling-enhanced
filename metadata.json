@@ -1,0 +1,5 @@
+{
+  "name": "AI Patient Counseling Assistant",
+  "description": "An AI-powered research assistant that fetches real-time drug and health topic information from authoritative sources and generates easy-to-understand patient counseling points using Gemini.",
+  "requestFramePermissions": []
+}
